@@ -11,7 +11,11 @@
       --bg: #F8F8F6; --surface: #EFEFEC; --surface2: #E6E6E2;
       --text: #1A1A1A; --muted: #6B6B6B; --accent: #4A6FA5;
       --accent-lt: #EAF0F8; --border: #DDDDD8; --radius: 8px;
-      --green: #3A7D4A; --green-lt: #EAF3EC;
+      --green: #3A7D4A; --amber: #8A6420; --green-lt: #EAF3EC;
+      --dg-band: #F1F1EE; --dg-line: #C9C9C2;
+      --d-net: #5A7A8A; --d-net-fill: #E9EFF4;
+      --d-media: #7A4A8A; --d-media-fill: #F2ECF5;
+      --d-photo: #9A6A2A; --d-photo-fill: #F6EEDD;
     }
 
     /* Dark theme. Defined in three places on purpose:
@@ -24,14 +28,22 @@
         --bg: #14161A; --surface: #1C1F25; --surface2: #23272E;
         --text: #E8E8EC; --muted: #9BA1AB; --accent: #7FA6DC;
         --accent-lt: #1E2732; --border: #2C313A;
-        --green: #6FBF84; --green-lt: #16241B;
+        --green: #6FBF84; --amber: #D9A45A; --green-lt: #16241B;
+        --dg-band: #232A33; --dg-line: #3A3D4A;
+        --d-net: #8FAABC; --d-net-fill: #1E2A2A;
+        --d-media: #9E6E9E; --d-media-fill: #2A1E2A;
+        --d-photo: #C89A6A; --d-photo-fill: #2A2014;
       }
     }
     :root[data-theme="dark"] {
       --bg: #14161A; --surface: #1C1F25; --surface2: #23272E;
       --text: #E8E8EC; --muted: #9BA1AB; --accent: #7FA6DC;
       --accent-lt: #1E2732; --border: #2C313A;
-      --green: #6FBF84; --green-lt: #16241B;
+      --green: #6FBF84; --amber: #D9A45A; --green-lt: #16241B;
+      --dg-band: #232A33; --dg-line: #3A3D4A;
+      --d-net: #8FAABC; --d-net-fill: #1E2A2A;
+      --d-media: #9E6E9E; --d-media-fill: #2A1E2A;
+      --d-photo: #C89A6A; --d-photo-fill: #2A2014;
     }
     /* The one hardcoded light background in the demos. */
     @media (prefers-color-scheme: dark) {
@@ -51,7 +63,62 @@
       transition: color .15s, border-color .15s, background .15s; padding: 0; margin-left: 1.25rem; }
     .theme-toggle:hover { color: var(--text); border-color: var(--accent); background: var(--surface); }
     .theme-toggle svg { width: 15px; height: 15px; }
-    .theme-toggle .icon-moon { display: none; }
+/* AV1 queue panel + arch diagram theme styles */
+#demo-arch svg *[fill="#1C1F26"] { fill: var(--dg-band); }
+#demo-arch svg *[fill="#2A2D3A"] { fill: var(--dg-band); }
+#demo-arch svg *[stroke="#6E8E9E80"] { stroke: var(--d-net); stroke-opacity: .5; }
+#demo-arch svg *[fill="#1A1D24"] { fill: var(--dg-band); }
+#demo-arch svg *[fill="#232A33"] { fill: var(--dg-band); }
+#demo-arch svg *[fill="#1A2028"] { fill: var(--dg-band); }
+#demo-arch svg *[fill="#1E2A1E"] { fill: var(--green-lt); }
+#demo-arch svg *[fill="#1A2215"] { fill: var(--green-lt); }
+#demo-arch svg *[fill="#2A1E2A"] { fill: var(--d-media-fill); }
+#demo-arch svg *[fill="#1E2A2A"] { fill: var(--d-net-fill); }
+#demo-arch svg *[fill="#2A2014"] { fill: var(--d-photo-fill); }
+#demo-arch svg *[fill="#E8E8F0"] { fill: var(--text); }
+#demo-arch svg *[fill="#A8ACB8"] { fill: var(--muted); }
+#demo-arch svg *[fill="#6A6D7A"] { fill: var(--muted); }
+#demo-arch svg *[fill="#5A5D6A"] { fill: var(--muted); }
+#demo-arch svg *[fill="#4A6A3A"] { fill: var(--green); }
+#demo-arch svg *[fill="#6A8A5A"] { fill: var(--green); }
+#demo-arch svg *[fill="#5E9E6E"] { fill: var(--green); }
+#demo-arch svg *[fill="#5A3A5A"] { fill: var(--d-media); }
+#demo-arch svg *[fill="#7A4A7A"] { fill: var(--d-media); }
+#demo-arch svg *[fill="#9E6E9E"] { fill: var(--d-media); }
+#demo-arch svg *[fill="#7A5A2A"] { fill: var(--d-photo); }
+#demo-arch svg *[fill="#5A4A2A"] { fill: var(--d-photo); }
+#demo-arch svg *[fill="#9E7A4A"] { fill: var(--d-photo); }
+#demo-arch svg *[fill="#4A6FA5"] { fill: var(--accent); }
+#demo-arch svg *[fill="#81A1C1"] { fill: var(--accent); }
+#demo-arch svg *[fill="#8FAABC"] { fill: var(--d-net); }
+#demo-arch svg *[fill="#6E8E9E"] { fill: var(--d-net); }
+#demo-arch svg *[fill="#8A8D9A"] { fill: var(--muted); }
+#demo-arch svg *[fill="#3A3D4A"] { fill: var(--dg-line); }
+#demo-arch svg *[stroke="#5E9E6E"] { stroke: var(--green); }
+#demo-arch svg *[stroke="#9E6E9E"] { stroke: var(--d-media); }
+#demo-arch svg *[stroke="#4A6FA5"] { stroke: var(--accent); }
+#demo-arch svg *[stroke="#9E7A4A"] { stroke: var(--d-photo); }
+#demo-arch svg *[stroke="#6E8E9E"] { stroke: var(--d-net); }
+#demo-arch svg *[stroke="#8A8D9A"] { stroke: var(--muted); }
+#demo-arch svg *[stroke="#5A5D6A"] { stroke: var(--muted); }
+#demo-arch svg *[stroke="#3A3D4A"] { stroke: var(--dg-line); }
+/* Hover magnifier (loupe) follows the pointer over the diagram */
+#demo-arch svg #lensBg { fill: var(--dg-band); }
+#demo-arch svg #lensRim { stroke: var(--accent); }
+.pipeline-controls button.av-switch-on { background:var(--green-lt); color:var(--green); border-color:var(--green); }
+.pipeline-controls button.av-scanbtn { background:var(--accent-lt); color:var(--accent); border-color:var(--accent); }
+.av-bar { display:flex; gap:.6rem; margin-top:.6rem; }
+.av-total { font-size:0.75rem; color:var(--text); }
+.av-table { display:flex; flex-direction:column; margin-top:.3rem; }
+.av-row { display:flex; align-items:center; gap:.3rem; padding:.3rem .4rem; background:var(--surface); border:1px solid var(--border); border-radius:.3rem; transition:border-color .2s; }
+.av-row.enc { border-color:var(--accent); }
+.av-row.done { border-color:var(--green); }
+.av-row-info { color:var(--text); border-radius:.3rem; padding:.35rem .5rem; font-family:'Menlo',monospace; font-size:0.8rem; }
+.av-state { color:var(--text); border-radius:.3rem; padding:.25rem .5rem; font-family:'Menlo',monospace; font-size:0.8rem; }
+.av-state.state-done { color:var(--green); }
+.av-logbar { display:flex; align-items:center; margin-top:.3rem; }
+.av-log { color:var(--text); border-radius:.3rem; padding:.35rem .55rem; font-family:'Menlo',monospace; font-size:0.78rem; }
+.theme-toggle .icon-moon { display: none; }
     :root[data-theme="dark"] .theme-toggle .icon-sun { display: none; }
     :root[data-theme="dark"] .theme-toggle .icon-moon { display: inline; }
     @media (prefers-color-scheme: dark) {
@@ -126,7 +193,7 @@
     .demo-panel.open { display: block; }
 
     /* ── DEMO 1: Architecture Diagram ── */
-    .arch-diagram { padding: 2rem; background: #1C1F26; border-radius: 0 0 var(--radius) var(--radius); }
+    .arch-diagram { padding: 0.75rem 0.4rem; background: var(--dg-band); border-radius: 0 0 var(--radius) var(--radius); }
     .arch-diagram svg { width: 100%; height: auto; display: block; }
 
     /* ── DEMO 2: Encoding Pipeline ── */
@@ -138,21 +205,21 @@
     .pipeline-controls button:disabled { opacity: 0.4; cursor: not-allowed; }
     .machines { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
     .machine { background: var(--surface2); border-radius: var(--radius); padding: 1rem 1.25rem; border: 1px solid var(--border); }
-    .machine-name { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 0.5rem; }
-    .machine-status { font-size: 0.8125rem; color: var(--muted); margin-bottom: 0.75rem; min-height: 1.2em; }
+    .machine-name { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 0.5rem; }
+    .machine-status { font-size: 0.9rem; color: var(--text); margin-bottom: 0.75rem; min-height: 1.2em; }
     .machine-jobs { display: flex; flex-direction: column; gap: 0.35rem; min-height: 60px; }
-    .job-pill { font-size: 0.75rem; font-weight: 500; padding: 0.3rem 0.65rem; border-radius: 4px; background: var(--bg); border: 1px solid var(--border); color: var(--text); display: flex; align-items: center; gap: 0.5rem; }
+    .job-pill { font-size: 0.85rem; font-weight: 500; padding: 0.35rem 0.7rem; border-radius: 5px; background: var(--bg); border: 1px solid var(--border); color: var(--text); display: flex; align-items: center; gap: 0.5rem; }
     .job-pill.encoding { background: var(--accent-lt); border-color: var(--accent); color: var(--accent); }
     .job-pill.done { background: var(--green-lt); border-color: #3A7D4A; color: var(--green); }
     .job-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex-shrink: 0; }
     .encoding .job-dot { animation: pulse 1s infinite; }
     @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
-    .pipeline-log { background: #1C1F26; border-radius: var(--radius); padding: 1rem 1.25rem; font-size: 0.75rem; font-family: 'Courier New', monospace; color: #8FBCBB; line-height: 1.8; max-height: 120px; overflow-y: auto; }
+    .pipeline-log { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.25rem; font-size: 0.85rem; font-family: 'Menlo', monospace; color: var(--text); line-height: 1.8; max-height: 150px; overflow-y: auto; }
     .log-line { opacity: 0; animation: fadein 0.3s forwards; }
     @keyframes fadein { to { opacity: 1; } }
-    .log-green { color: #A3BE8C; }
-    .log-yellow { color: #EBCB8B; }
-    .log-blue { color: #81A1C1; }
+    .log-green { color: var(--green); }
+    .log-yellow { color: var(--amber); }
+    .log-blue { color: var(--accent); }
 
 
     /* ── DEMO 3: Screening Pipeline ── */
@@ -341,7 +408,7 @@
     <p class="eyebrow">Kansas City, MO — Open to remote</p>
     <h1>IT Support &amp;<br>Software Development</h1>
     <p class="facts">10 years hands-on IT&nbsp; · &nbsp;A.A.S. Software Development, Dec 2025&nbsp; · &nbsp;Kansas City, MO — open to remote</p>
-    <p class="tagline">I've spent years being the person who fixes things — POS systems, delivery platforms, server infrastructure, automation pipelines. Now I'm looking for a role where that's the job description.</p>
+    <p class="tagline">IT professional and software development graduate seeking an entry-level IT Support / Junior Developer role. Ten years as sole technical resource — POS &amp; delivery platforms, self-hosted infrastructure, automation pipelines.</p>
     <a href="Usa_Kim_Resume.pdf" class="btn btn-primary" download>Download Resume (PDF)</a>
     <a href="#projects" class="btn btn-secondary">View Projects</a>
     <a href="Usa_Kim_Resume.docx" class="docx-link" download>or .docx</a>
@@ -356,22 +423,13 @@
       <div class="exp-card">
         <div class="exp-head">
           <h3>IT &amp; Operations</h3>
-          <span class="exp-meta">Steam Bowl Chinese Restaurant &nbsp;·&nbsp; Aug 2016 – Aug 2026</span>
+          <span class="exp-meta">Steam Bowl Chinese Restaurant &nbsp;·&nbsp; Aug 2012 – May 2017; Jun 2022 – Nov 2026</span>
         </div>
         <ul>
-          <li>Administered Clover Duo POS end to end: setup, staff onboarding and training, ongoing troubleshooting.</li>
-          <li>Worked outages and billing discrepancies through DoorDash, Uber Eats, and Grubhub vendor support — sole technical resource, no escalation path.</li>
-        </ul>
-      </div>
-
-      <div class="exp-card">
-        <div class="exp-head">
-          <h3>Office Administrator → E-Commerce Specialist</h3>
-          <span class="exp-meta">City Thrift / Team Thrift &nbsp;·&nbsp; May 2021 – Jun 2022</span>
-        </div>
-        <ul>
-          <li>Built an intake process for 100+ inbound requests a day and trained my replacement to run it independently.</li>
-          <li>Resolved technical issues faster than the on-staff IT contact; staff routed problems to me first.</li>
+          <li>Sole technical resource for POS, delivery, and security systems — resolved hardware/software failures with no external support.</li>
+          <li>Owned Clover Duo POS end to end — setup, staff onboarding and training, troubleshooting.</li>
+          <li>Handled outages, billing disputes, promotions, and account configuration across DoorDash, Uber Eats, and Grubhub.</li>
+          <li>Installed and configured the security camera system; managed purchasing, scheduling, and banking reconciliation.</li>
         </ul>
       </div>
 
@@ -381,8 +439,21 @@
           <span class="exp-meta">Twisted Fresh &nbsp;·&nbsp; May 2017 – Mar 2020</span>
         </div>
         <ul>
-          <li>First point of contact for staff hardware and software issues; repaired and maintained POS hardware and peripherals.</li>
-          <li>Trained all incoming staff on POS systems, workflows, and customer service standards.</li>
+          <li>First point of contact for staff tech issues; repaired and maintained POS hardware and peripherals.</li>
+          <li>Trained all incoming staff — POS, food prep workflows, service standards.</li>
+          <li>Peak shift: 40+ orders, $320+ revenue in one hour on a two-person line — zero errors or complaints.</li>
+        </ul>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-head">
+          <h3>Office Administrator → E-Commerce Specialist</h3>
+          <span class="exp-meta">City Thrift / Team Thrift &nbsp;·&nbsp; May 2021 – Jun 2022</span>
+        </div>
+        <ul>
+          <li>Fixed tech issues faster than the on-staff IT contact — became the staff's go-to person.</li>
+          <li>Built a 100+ voicemails/day intake process — logging, follow-up, scheduling — and trained my replacement to run it.</li>
+          <li>Managed marketplace listings end to end; built an Apple ecosystem workflow for the listing team.</li>
         </ul>
       </div>
 
@@ -412,7 +483,7 @@
       <div class="skill-group">
         <h3>Development</h3>
         <ul>
-          <li>Python</li><li>C#</li><li>WinUI3</li><li>C++</li><li>Java</li>
+          <li>Python</li><li>C#</li><li>C++</li><li>Java</li>
           <li>JavaScript</li><li>HTML &amp; CSS</li><li>SQL</li>
           <li>Bash / Shell</li><li>FastAPI</li><li>REST APIs</li><li>ffmpeg</li>
         </ul>
@@ -433,10 +504,10 @@
             <h3>Self-Hosted Home Server &amp; Media Infrastructure</h3>
             <span class="badge badge-complete">Complete</span>
           </div>
-          <p class="desc">Designed and run a 32-container homelab on a UGREEN NAS: 11 Docker Compose stacks under Portainer, a reverse-proxied edge reachable only through a Cloudflare Tunnel and a Tailscale tailnet with no ports forwarded, and an eight-service download stack sharing a single WireGuard namespace so it loses the network if the VPN drops. Along the way: NAT loopback, reverse proxy conflicts, and host-networking edge cases.</p>
+          <p class="desc">Designed and run a 36-container homelab on a Linux NAS: 14 service stacks under a container manager — media, ML photo search, mail, passwords, monitoring. Zero forwarded ports: public via a reverse-proxy tunnel, private via a VPN tailnet — solved NAT loopback and reverse-proxy conflicts; six services share one kernel network namespace, so they lose the network if the VPN drops. Along the way: NAT loopback, reverse proxy conflicts, and host-networking edge cases.</p>
           <div class="tags">
             <span class="tag">Docker</span><span class="tag">Portainer</span><span class="tag">Linux</span>
-            <span class="tag">Networking</span><span class="tag">Nginx</span><span class="tag">Tailscale</span><span class="tag">Jellyfin</span>
+            <span class="tag">Networking</span><span class="tag">Nginx</span><span class="tag">VPN & DNS</span><span class="tag">Homelab</span>
           </div>
         </div>
         <button class="demo-toggle open" onclick="toggleDemo('demo-arch', this)">
@@ -444,7 +515,7 @@
         </button>
         <div class="demo-panel open" id="demo-arch">
           <div class="arch-diagram">
-            <svg viewBox="0 0 780 566" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+            <svg viewBox="18 5 754 552" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff06" stroke-width="1"/>
@@ -455,11 +526,14 @@
     <marker id="arr-t" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
       <path d="M0,0 L6,3 L0,6 Z" fill="#6E8E9E"/>
     </marker>
+    <clipPath id="lenscp"><circle id="lensc" cx="390" cy="283" r="88"/></clipPath>
   </defs>
 
   <rect width="780" height="566" fill="#1C1F26"/>
   <rect width="780" height="566" fill="url(#grid)"/>
 
+  <!-- everything inside #dgm is what the hover loupe magnifies -->
+  <g id="dgm">
   <!-- INTERNET -->
   <g transform="translate(300,10)">
     <ellipse cx="90" cy="20" rx="86" ry="19" fill="#2A2D3A" stroke="#4A6FA5" stroke-width="1.5"/>
@@ -473,63 +547,61 @@
   <g transform="translate(78,68)">
     <rect width="270" height="40" rx="6" fill="#1E2A2A" stroke="#6E8E9E" stroke-width="1.5"/>
     <text x="135" y="16" text-anchor="middle" fill="#8FAABC" font-size="8" font-weight="700" letter-spacing="0.06em">PUBLIC INGRESS — NO OPEN PORTS</text>
-    <text x="135" y="30" text-anchor="middle" fill="#E8E8F0" font-size="10" font-weight="600">Cloudflare Tunnel (cloudflared)</text>
+    <text x="135" y="30" text-anchor="middle" fill="#E8E8F0" font-size="10" font-weight="600">reverse-proxy tunnel</text>
   </g>
   <g transform="translate(432,68)">
     <rect width="270" height="40" rx="6" fill="#1E2A2A" stroke="#6E8E9E" stroke-width="1.5"/>
     <text x="135" y="16" text-anchor="middle" fill="#8FAABC" font-size="8" font-weight="700" letter-spacing="0.06em">PRIVATE ACCESS</text>
-    <text x="135" y="30" text-anchor="middle" fill="#E8E8F0" font-size="10" font-weight="600">Tailscale tailnet</text>
+    <text x="135" y="30" text-anchor="middle" fill="#E8E8F0" font-size="10" font-weight="600">VPN tailnet</text>
   </g>
   <line x1="213" y1="108" x2="213" y2="130" stroke="#6E8E9E80" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-t)"/>
   <line x1="567" y1="108" x2="567" y2="130" stroke="#6E8E9E80" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-t)"/>
 
   <!-- HOST -->
   <rect x="24" y="130" width="732" height="404" rx="8" fill="#1A1D24" stroke="#3A3D4A" stroke-width="1.5"/>
-  <text x="390" y="148" text-anchor="middle" fill="#5A5D6A" font-size="9.5" font-weight="700" letter-spacing="0.09em">UGREEN NAS · DEBIAN 12 · DOCKER + PORTAINER · 11 STACKS / 32 CONTAINERS</text>
+  <text x="390" y="148" text-anchor="middle" fill="#5A5D6A" font-size="9.5" font-weight="700" letter-spacing="0.09em">LINUX NAS HOST · CONTAINER MANAGER · 14 STACKS / 36 CONTAINERS</text>
 
   <!-- edge / proxy network -->
   <rect x="38" y="158" width="704" height="60" rx="7" fill="#1A2028" stroke="#6E8E9E" stroke-width="1.3" stroke-dasharray="5,3"/>
-  <text x="52" y="173" fill="#6E8E9E" font-size="8" font-weight="700" letter-spacing="0.07em">SHARED &quot;proxy&quot; NETWORK — REVERSE-PROXIED EDGE</text>
+  <text x="390" y="173" text-anchor="middle" fill="#6E8E9E" font-size="8" font-weight="700" letter-spacing="0.07em">SHARED &quot;proxy&quot; NETWORK — REVERSE-PROXIED EDGE</text>
   <g fill="#E8E8F0" font-size="9.5" font-weight="600" text-anchor="middle">
-    <rect x="50" y="180" width="106" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="103" y="198">Stalwart mail</text>
-    <rect x="166" y="180" width="106" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="219" y="198">Vaultwarden</text>
-    <rect x="282" y="180" width="106" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="335" y="198">Portainer</text>
-    <rect x="398" y="180" width="106" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="451" y="198">Uptime Kuma</text>
-    <rect x="514" y="180" width="106" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="567" y="198">wger nginx</text>
-    <rect x="630" y="180" width="100" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="680" y="198">cloudflared</text>
+    <rect x="50" y="180" width="106" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="103" y="198">Mail server</text>
+    <rect x="166" y="180" width="106" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="219" y="198">Password vault</text>
+    <rect x="282" y="180" width="106" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="335" y="198">Container manager</text>
+    <rect x="398" y="180" width="106" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="451" y="198">Status monitor</text>
+    <rect x="514" y="180" width="106" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="567" y="198">Recipe app</text>
+    <rect x="630" y="180" width="100" height="28" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="680" y="198">Public tunnel</text>
   </g>
 
-  <!-- arr stack: gluetun namespace -->
+  <!-- arr stack: vpn namespace -->
   <rect x="38" y="230" width="430" height="132" rx="7" fill="#1A2215" stroke="#5E9E6E" stroke-width="1.5" stroke-dasharray="5,3"/>
-  <text x="52" y="245" fill="#6A8A5A" font-size="8" font-weight="700" letter-spacing="0.06em">GLUETUN — WIREGUARD → PROTONVPN (NL / CH / US)</text>
-  <text x="52" y="257" fill="#4A6A3A" font-size="7.5">network_mode: container:gluetun — 8 services share this namespace, no leak path</text>
+  <text x="253" y="245" text-anchor="middle" fill="#6A8A5A" font-size="8" font-weight="700" letter-spacing="0.06em">VPN NAMESPACE — VPN PROVIDER</text>
+  <text x="52" y="257" fill="#4A6A3A" font-size="7.5">network_mode: container:vpn — 6 services share this namespace, no leak path</text>
   <g fill="#E8E8F0" font-size="9" font-weight="600" text-anchor="middle">
-    <rect x="50" y="266" width="96" height="26" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="98" y="283">qBittorrent</text>
-    <rect x="154" y="266" width="96" height="26" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="202" y="283">Prowlarr</text>
-    <rect x="258" y="266" width="96" height="26" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="306" y="283">Sonarr</text>
-    <rect x="362" y="266" width="96" height="26" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="410" y="283">Radarr</text>
-    <rect x="50" y="298" width="96" height="26" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="98" y="315">Lidarr</text>
-    <rect x="154" y="298" width="96" height="26" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="202" y="315">Bazarr</text>
-    <rect x="258" y="298" width="96" height="26" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="306" y="315">Byparr</text>
-    <rect x="362" y="298" width="96" height="26" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="410" y="315">port-sync</text>
+    <rect x="101" y="266" width="96" height="24" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="149" y="282">Series library</text>
+    <rect x="205" y="266" width="96" height="24" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="253" y="282">Movie library</text>
+    <rect x="309" y="266" width="96" height="24" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="357" y="282">Album library</text>
+    <rect x="101" y="294" width="96" height="24" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="149" y="310">Subtitle fetcher</text>
+    <rect x="205" y="294" width="96" height="24" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="253" y="310">Metadata fixer</text>
+    <rect x="309" y="294" width="96" height="24" rx="5" fill="#1E2A1E" stroke="#5E9E6E" stroke-width="1.2"/><text x="357" y="310">Port syncer</text>
   </g>
-  <text x="253" y="345" text-anchor="middle" fill="#6A8A5A" font-size="8">every port these expose is published by gluetun, not by the containers</text>
+  <text x="253" y="345" text-anchor="middle" fill="#6A8A5A" font-size="8">every port these expose is published by the VPN gateway, not by the containers</text>
   <text x="253" y="356" text-anchor="middle" fill="#4A6A3A" font-size="7.5">if the tunnel drops, they lose the network with it</text>
 
   <!-- media, on the normal bridge -->
   <rect x="480" y="230" width="262" height="132" rx="7" fill="#1A1D24" stroke="#4A6FA5" stroke-width="1.3" stroke-dasharray="5,3"/>
-  <text x="494" y="245" fill="#4A6FA5" font-size="8" font-weight="700" letter-spacing="0.06em">arrstack_default — DIRECT LAN</text>
+  <text x="611" y="245" text-anchor="middle" fill="#4A6FA5" font-size="8" font-weight="700" letter-spacing="0.06em">MEDIA STACK — DIRECT LAN</text>
   <g fill="#E8E8F0" font-size="9.5" font-weight="600" text-anchor="middle">
-    <rect x="492" y="258" width="112" height="30" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="548" y="277">Jellyfin</text>
-    <rect x="616" y="258" width="112" height="30" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="672" y="277">Seerr</text>
-    <rect x="492" y="298" width="112" height="30" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="548" y="317">Navidrome</text>
-    <rect x="616" y="298" width="112" height="30" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="672" y="317">Audiobookshelf</text>
+    <rect x="492" y="258" width="112" height="30" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="548" y="277">Video library</text>
+    <rect x="616" y="258" width="112" height="30" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="672" y="277">Request list</text>
+    <rect x="492" y="298" width="112" height="30" rx="5" fill="#232A33" stroke="#4A6FA5" stroke-width="1.2"/><text x="548" y="317">VPN gateway</text>
   </g>
-  <text x="611" y="348" text-anchor="middle" fill="#4A6FA5" font-size="7.5">playback + requests stay off the VPN path</text>
+  <text x="611" y="340" text-anchor="middle" fill="#4A6FA5" font-size="7.5">video + requests stay LAN-direct</text>
+  <text x="611" y="352" text-anchor="middle" fill="#4A6FA5" font-size="7.5">the VPN gateway's compose lives here</text>
 
   <!-- app stacks with their own datastores -->
   <rect x="38" y="374" width="352" height="94" rx="7" fill="#1A1D24" stroke="#9E7A4A" stroke-width="1.3" stroke-dasharray="5,3"/>
-  <text x="52" y="389" fill="#7A5A2A" font-size="8" font-weight="700" letter-spacing="0.06em">IMMICH STACK — PHOTOS</text>
+  <text x="214" y="389" text-anchor="middle" fill="#7A5A2A" font-size="8" font-weight="700" letter-spacing="0.06em">PHOTO STACK — LOCAL ML SEARCH</text>
   <g fill="#E8E8F0" font-size="9" font-weight="600" text-anchor="middle">
     <rect x="50" y="400" width="78" height="26" rx="5" fill="#2A2014" stroke="#9E7A4A" stroke-width="1.2"/><text x="89" y="417">Server</text>
     <rect x="136" y="400" width="78" height="26" rx="5" fill="#2A2014" stroke="#9E7A4A" stroke-width="1.2"/><text x="175" y="417">ML</text>
@@ -537,25 +609,25 @@
     <rect x="308" y="400" width="74" height="26" rx="5" fill="#2A2014" stroke="#9E7A4A" stroke-width="1.2"/><text x="345" y="417">pgvector</text>
   </g>
   <text x="214" y="444" text-anchor="middle" fill="#7A5A2A" font-size="7.5">machine-learning search runs locally against a vector database</text>
-  <text x="214" y="457" text-anchor="middle" fill="#5A4A2A" font-size="7.5">postgres 16 · vectorchord</text>
+  <text x="214" y="457" text-anchor="middle" fill="#5A4A2A" font-size="7.5">postgres + local vector search</text>
 
   <rect x="402" y="374" width="340" height="94" rx="7" fill="#1A1D24" stroke="#9E6E9E" stroke-width="1.3" stroke-dasharray="5,3"/>
-  <text x="416" y="389" fill="#7A4A7A" font-size="8" font-weight="700" letter-spacing="0.06em">WGER STACK — FITNESS API (7 CONTAINERS)</text>
+  <text x="572" y="389" text-anchor="middle" fill="#7A4A7A" font-size="8" font-weight="700" letter-spacing="0.06em">MEDIA &amp; CONNECT STACKS — OWN LAN NETWORKS</text>
   <g fill="#E8E8F0" font-size="9" font-weight="600" text-anchor="middle">
-    <rect x="414" y="400" width="74" height="26" rx="5" fill="#2A1E2A" stroke="#9E6E9E" stroke-width="1.2"/><text x="451" y="417">web</text>
-    <rect x="496" y="400" width="86" height="26" rx="5" fill="#2A1E2A" stroke="#9E6E9E" stroke-width="1.2"/><text x="539" y="417">celery ×2</text>
-    <rect x="590" y="400" width="66" height="26" rx="5" fill="#2A1E2A" stroke="#9E6E9E" stroke-width="1.2"/><text x="623" y="417">redis</text>
-    <rect x="664" y="400" width="66" height="26" rx="5" fill="#2A1E2A" stroke="#9E6E9E" stroke-width="1.2"/><text x="697" y="417">pg 15</text>
+    <rect x="412" y="400" width="76" height="26" rx="5" fill="#2A1E2A" stroke="#9E6E9E" stroke-width="1.2"/><text x="450" y="417">Music server</text>
+    <rect x="498" y="400" width="66" height="26" rx="5" fill="#2A1E2A" stroke="#9E6E9E" stroke-width="1.2"/><text x="531" y="417">Audiobooks</text>
+    <rect x="574" y="400" width="92" height="26" rx="5" fill="#2A1E2A" stroke="#9E6E9E" stroke-width="1.2"/><text x="620" y="417" font-size="8">Remote desktop ×2</text>
+    <rect x="676" y="400" width="60" height="26" rx="5" fill="#2A1E2A" stroke="#9E6E9E" stroke-width="1.2"/><text x="706" y="417">Site proxy</text>
   </g>
-  <text x="572" y="444" text-anchor="middle" fill="#7A4A7A" font-size="7.5">async workers + scheduler behind the shared nginx above</text>
-  <text x="572" y="457" text-anchor="middle" fill="#5A3A5A" font-size="7.5">powersync for offline-first clients</text>
+  <text x="572" y="444" text-anchor="middle" fill="#7A4A7A" font-size="7.5">music / audiobooks / remote desktop / site proxy — each its own stack network</text>
+  <text x="572" y="457" text-anchor="middle" fill="#5A3A5A" font-size="7.5">recipe app bridges the edge · shared services run in the VPN namespace</text>
 
   <!-- ops -->
   <rect x="38" y="480" width="704" height="42" rx="7" fill="#1A1D24" stroke="#3A3D4A" stroke-width="1.2"/>
-  <text x="52" y="495" fill="#5A5D6A" font-size="8" font-weight="700" letter-spacing="0.06em">OPERATIONS</text>
-  <g fill="#A8ACB8" font-size="9" text-anchor="middle">
-    <text x="250" y="512">Uptime Kuma — health checks &amp; alerting</text>
-    <text x="520" y="512">Diun — image-update notifications</text>
+  <text x="390" y="495" text-anchor="middle" fill="#5A5D6A" font-size="8" font-weight="700" letter-spacing="0.06em">OPERATIONS &amp; AUTOMATION</text>
+  <g fill="#5A5D6A" font-size="7.5" text-anchor="middle">
+    <text x="390" y="512">status monitor · wallpaper sync · sweepers + seeders · dashboards · device mirror</text>
+    <!-- aux merged -->
   </g>
 
   <!-- legend -->
@@ -567,10 +639,20 @@
     <rect x="278" y="0" width="10" height="10" rx="2" fill="#2A2014" stroke="#9E7A4A" stroke-width="1.4"/>
     <text x="293" y="9" fill="#8A8D9A" font-size="8.5">Photos</text>
     <rect x="358" y="0" width="10" height="10" rx="2" fill="#2A1E2A" stroke="#9E6E9E" stroke-width="1.4"/>
-    <text x="373" y="9" fill="#8A8D9A" font-size="8.5">Fitness API</text>
+    <text x="373" y="9" fill="#8A8D9A" font-size="8.5">Media/Connect</text>
     <line x1="460" y1="5" x2="480" y2="5" stroke="#6E8E9E" stroke-width="1.5" stroke-dasharray="4,3"/>
     <text x="486" y="9" fill="#8A8D9A" font-size="8.5">Encrypted tunnel</text>
-    <text x="600" y="9" fill="#6A6D7A" font-size="8">read from the live host, 2026-08-30</text>
+    <text x="712" y="9" text-anchor="end" fill="#6A6D7A" font-size="8">read from the live host, 2026-11-30</text>
+  </g>
+  </g><!-- /dgm -->
+
+  <!-- hover magnifier: #dgm drawn at 2.2x inside a pointer-following lens -->
+  <g id="lens" opacity="0">
+    <circle id="lensBg" cx="390" cy="283" r="88"/>
+    <g clip-path="url(#lenscp)">
+      <use id="lensUse" href="#dgm" transform="translate(0,0) scale(2.2)"/>
+    </g>
+    <circle id="lensRim" cx="390" cy="283" r="88" fill="none" stroke-width="2"/>
   </g>
 </svg>
           </div>
@@ -584,7 +666,7 @@
             <h3>Distributed Video Encoding Pipeline</h3>
             <span class="badge badge-complete">Complete</span>
           </div>
-          <p class="desc">Automated a two-PC distributed encoding workflow using PowerShell scripts watching NAS-mounted shared folders for job intake, distribution, and assembly — handling edge cases including Unicode filename sanitization and wildcard path handling.</p>
+          <p class="desc">PowerShell watchers on NAS-mounted folders run job intake, distribution, and assembly across two PCs — Unicode-safe, wildcard paths handled.</p>
           <div class="tags">
             <span class="tag">PowerShell</span><span class="tag">Automation</span>
             <span class="tag">NAS</span><span class="tag">Windows</span><span class="tag">FFmpeg</span>
@@ -605,20 +687,20 @@
               <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent);margin-bottom:0.5rem;">Z:\ — NAS Shared Drive</div>
               <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0.5rem;">
                 <div style="background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:0.6rem 0.75rem;">
-                  <div style="font-size:0.7rem;font-weight:700;color:var(--muted);letter-spacing:0.05em;margin-bottom:0.4rem;">📁 input\</div>
-                  <div id="folder-input" style="font-size:0.7rem;color:var(--muted);min-height:1rem;font-family:'Courier New',monospace;"></div>
+                  <div style="font-size:0.78rem;font-weight:700;color:var(--text);letter-spacing:0.05em;margin-bottom:0.4rem;">📁 input\</div>
+                  <div id="folder-input" style="font-size:0.78rem;color:var(--text);min-height:1rem;font-family:'Courier New',monospace;"></div>
                 </div>
                 <div style="background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:0.6rem 0.75rem;">
-                  <div style="font-size:0.7rem;font-weight:700;color:var(--muted);letter-spacing:0.05em;margin-bottom:0.4rem;">📁 split\</div>
-                  <div id="folder-split" style="font-size:0.7rem;color:var(--muted);min-height:1rem;font-family:'Courier New',monospace;"></div>
+                  <div style="font-size:0.78rem;font-weight:700;color:var(--text);letter-spacing:0.05em;margin-bottom:0.4rem;">📁 split\</div>
+                  <div id="folder-split" style="font-size:0.78rem;color:var(--text);min-height:1rem;font-family:'Courier New',monospace;"></div>
                 </div>
                 <div style="background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:0.6rem 0.75rem;">
-                  <div style="font-size:0.7rem;font-weight:700;color:var(--muted);letter-spacing:0.05em;margin-bottom:0.4rem;">📁 encoded\</div>
-                  <div id="folder-encoded" style="font-size:0.7rem;color:var(--muted);min-height:1rem;font-family:'Courier New',monospace;"></div>
+                  <div style="font-size:0.78rem;font-weight:700;color:var(--text);letter-spacing:0.05em;margin-bottom:0.4rem;">📁 encoded\</div>
+                  <div id="folder-encoded" style="font-size:0.78rem;color:var(--text);min-height:1rem;font-family:'Courier New',monospace;"></div>
                 </div>
                 <div style="background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:0.6rem 0.75rem;">
-                  <div style="font-size:0.7rem;font-weight:700;color:var(--muted);letter-spacing:0.05em;margin-bottom:0.4rem;">📁 output\</div>
-                  <div id="folder-output" style="font-size:0.7rem;color:var(--muted);min-height:1rem;font-family:'Courier New',monospace;"></div>
+                  <div style="font-size:0.78rem;font-weight:700;color:var(--text);letter-spacing:0.05em;margin-bottom:0.4rem;">📁 output\</div>
+                  <div id="folder-output" style="font-size:0.78rem;color:var(--text);min-height:1rem;font-family:'Courier New',monospace;"></div>
                 </div>
               </div>
             </div>
@@ -638,63 +720,41 @@
               <div style="color:#8B8E99; font-style:italic;">Press Start to run the simulation...</div>
             </div>
           </div>
-        </div>
-      </div>
+        </div>      </div>
 
 
-      <!-- PROJECT 3: Service Stack & Training-Data Pipeline -->
+      <!-- PROJECT 3: AV1 Compression Automation -->
       <div class="project-card">
         <div class="card-header">
           <div class="card-top">
-            <h3>Self-Hosted Service Stack &amp; Training-Data Pipeline</h3>
+            <h3>AV1 Compression Automation</h3>
             <span class="badge badge-active">Ongoing</span>
           </div>
-          <p class="desc">I run a multi-service Docker Compose deployment — FastAPI, ChromaDB, SearXNG, ntfy, Cloudflare tunnel — reachable over Tailscale, and contribute media ingest, transcription, and UI fixes to the open-source project it is built on. On top of it I designed a training-data pipeline for video and audio: clips are cut cheaply first, held for human review, and captioned on the GPU only after approval, so no model time is spent on footage that gets rejected. Reviewers type plain notes like <code>mute 2.5-3.0s; crop</code> and the pipeline parses and applies them with ffmpeg before captioning.</p>
+          <p class="desc">The control panel served on the NAS drives two encoding workers on two PCs: it writes a per-worker switch file, scans a folder for what isn't AV1 yet, and reports bytes held and what compression at the measured size ratio would save. Safety rails by design: browse-only, no delete/move/rename route, never reads file bytes — and it never starts an encode itself, it only flips a switch a worker polls.</p>
           <div class="tags">
-            <span class="tag">Docker Compose</span><span class="tag">FastAPI</span><span class="tag">Python</span>
-            <span class="tag">ffmpeg</span><span class="tag">GPU Scheduling</span><span class="tag">Whisper</span>
-            <span class="tag">pyannote</span><span class="tag">Tailscale</span>
+            <span class="tag">Python stdlib</span><span class="tag">Queue + switch files</span><span class="tag">NAS</span>
+            <span class="tag">Two-worker control</span><span class="tag">Read-only UI</span>
           </div>
         </div>
-        <button class="demo-toggle open" onclick="toggleDemo('demo-screen', this)">
-          <span class="arrow">▼</span>&nbsp; Screening pipeline — 8s simulation
+        <button class="demo-toggle open" onclick="toggleDemo('demo-av1', this)">
+          <span class="arrow">▼</span>&nbsp; AV1 queue panel — scan, two workers, one switch each
         </button>
-        <div class="demo-panel open" id="demo-screen">
+        <div class="demo-panel open" id="demo-av1">
           <div class="pipeline-demo">
-            <h4>Why the gate exists</h4>
-            <p style="font-size:0.875rem;color:var(--muted);line-height:1.7;margin:-0.5rem 0 1.25rem;">
-              Captioning is the expensive step: a vision model plus speech-to-text on the GPU. Running it
-              before a human looks at the footage means paying for clips that get thrown away. Moving the
-              review <em>in front of</em> the GPU stage was the design decision — watch the rejected clip
-              stop at the gate.
-            </p>
-            <div class="pipeline-controls">
-              <button id="scr-start" onclick="startScreening()">▶ Start Simulation</button>
-              <button id="scr-reset" onclick="resetScreening()" disabled>↺ Reset</button>
-            </div>
-
-            <div class="scr-stages">
-              <div class="scr-stage" id="scr-st-cut"><span class="scr-stage-n">1</span> Cut clips</div>
-              <div class="scr-stage" id="scr-st-review"><span class="scr-stage-n">2</span> Human review</div>
-              <div class="scr-stage" id="scr-st-edit"><span class="scr-stage-n">3</span> Apply edits</div>
-              <div class="scr-stage" id="scr-st-caption"><span class="scr-stage-n">4</span> Caption (GPU)</div>
-              <div class="scr-stage" id="scr-st-export"><span class="scr-stage-n">5</span> Datasets</div>
-            </div>
-
-            <div class="scr-clips" id="scr-clips"></div>
-
-            <div class="scr-meters">
-              <div class="scr-meter"><span class="scr-meter-v" id="scr-gpu">0</span><span class="scr-meter-l">clips captioned on GPU</span></div>
-              <div class="scr-meter"><span class="scr-meter-v" id="scr-saved">0</span><span class="scr-meter-l">rejected before the GPU</span></div>
-              <div class="scr-meter"><span class="scr-meter-v" id="scr-edits">0</span><span class="scr-meter-l">edits applied from notes</span></div>
-            </div>
-
-            <div class="pipeline-log" id="scr-log">
-              <div style="color:#8B8E99; font-style:italic;">Press Start to run the simulation...</div>
-            </div>
+          <div class="pipeline-controls">
+            <button class="av-switch" id="sw-pc1" onclick="avSwitch('pc1')">▶ PC 1 · switch OFF</button>
+            <button class="av-switch" id="sw-pc2" onclick="avSwitch('pc2')">▶ PC 2 · switch OFF</button>
+            <button class="av-scanbtn" id="av-scan" onclick="avScan()">▶ Scan folder — read-only</button>
+            <button class="av-reset" id="av-reset" onclick="avReset()">↺ Reset panel</button>
+          </div>
+          <div class="av-bar"><span class="av-total" id="av-total">no scan yet — the panel lists names + sizes, never file bytes</span></div>
+          <div class="av-table" id="av-queue"></div>
+          <div class="av-logbar"><span class="av-log" id="av-log">safety rails: browse-only · no delete/move route · a worker only starts when its switch file says so</span></div>
           </div>
         </div>
       </div>
+
+
     </div>
   </div>
 </section>
@@ -713,7 +773,7 @@
         linkedin.com/in/usakim
       </a>
       <a href="https://github.com/usakim97" target="_blank" rel="noopener" class="contact-link">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77a5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a13.38 13.38 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
         github.com/usakim97
       </a>
     </div>
@@ -792,7 +852,7 @@ function delay(ms) { return new Promise(r => setTimeout(r, ms)); }
 function setFolder(id, files) {
   const el = document.getElementById(id);
     el.innerHTML = files.length
-    ? files.map(f => `<div style="color:#3A3D4A">${f}</div>`).join('')
+    ? files.map(f => `<div style="color:var(--text)">${f}</div>`).join('')
     : '';
 }
 
@@ -885,143 +945,145 @@ function resetPipeline() {
 }
 
 
-// ── Screening Pipeline Simulation ────────────────────────────────────────────
-const scrClips = [
-  { name: 'conv_10_004', note: 'Text in top left corner; crop appropriately', verdict: 'approved', edit: 'cropped 576x768' },
-  { name: 'h3v_0079',    note: 'mute 0.61-1.71s — second voice',              verdict: 'approved', edit: 'muted 1 span' },
-  { name: 'h3v_0142',    note: 'Out of focus the whole way through',          verdict: 'rejected', edit: null },
-  { name: 'conv_11_000', note: 'Audio only — remove the video',               verdict: 'approved', edit: 'video stripped' },
+
+// ── AV1 queue panel — mirrors av1_panel.py: switches, read-only scan, claims ──
+const AV_RATIO = 0.34, AV_TICK_MS = 1200;
+const AV_LABEL = { pc1: 'PC 1', pc2: 'PC 2' };
+const AV_FILES = [
+  { n: 'media/S01E07.mkv', mb: 812 }, { n: 'media/S01E08.mkv', mb: 796 },
+  { n: 'media/S01E09.mkv', mb: 824 }, { n: 'media/S01E10.mkv', mb: 803 },
+  { n: 'media/S01E11.mkv', mb: 788 }, { n: 'media/S01E12.mkv', mb: 812 },
+  { n: 'media/S01E13.mkv', mb: 188 }
 ];
-let scrRunning = false;
+let avRows = [], avOn = { pc1: false, pc2: false }, avActive = false;
 
-function scrLog(msg, cls='') {
-  const el = document.getElementById('scr-log');
-  const line = document.createElement('div');
-  line.className = 'log-line' + (cls ? ' ' + cls : '');
-  line.textContent = msg;
-  el.appendChild(line);
-  el.scrollTop = el.scrollHeight;
-}
-
-function scrStage(id, state) {
-  const el = document.getElementById('scr-st-' + id);
-  if (el) el.className = 'scr-stage' + (state ? ' ' + state : '');
-}
-
-function scrRenderClips(states) {
-  document.getElementById('scr-clips').innerHTML = scrClips.map((c, i) => {
-    const st = states[i] || {};
-    return `<div class="scr-clip ${st.visible ? 'visible' : ''} ${st.cls || ''}">
-      <div class="scr-clip-name">${c.name}</div>
-      <div class="scr-clip-note">${st.showNote ? c.note : '&nbsp;'}</div>
-      <div class="scr-clip-state">${st.label || ''}</div>
-    </div>`;
-  }).join('');
-}
-
-function scrSet(el, v) { document.getElementById(el).textContent = v; }
-
-async function startScreening() {
-  if (scrRunning) return;
-  scrRunning = true;
-  document.getElementById('scr-start').disabled = true;
-  document.getElementById('scr-reset').disabled = false;
-  document.getElementById('scr-log').innerHTML = '';
-  ['cut','review','edit','caption','export'].forEach(id => scrStage(id, ''));
-  let gpu = 0, saved = 0, edits = 0;
-  scrSet('scr-gpu', 0); scrSet('scr-saved', 0); scrSet('scr-edits', 0);
-  const states = scrClips.map(() => ({}));
-  scrRenderClips(states);
-
-  // 1 — cut
-  scrStage('cut', 'active');
-  scrLog('[cut] source video -> segmenting on speech, 24fps, 17n+5 frame grid', 'log-blue');
-  for (let i = 0; i < scrClips.length; i++) {
-    await delay(320);
-    states[i] = { visible: true, cls: '', label: 'cut' };
-    scrRenderClips(states);
+async function avScan() {
+  const q = document.getElementById('av-queue');
+  q.innerHTML = ''; avRows = [];
+  for (const f of AV_FILES) {
+    const i = avRows.length;
+    q.insertAdjacentHTML('beforeend',
+      '<div class="av-row" id="av-row' + i + '"><span class="av-row-info">' + f.n + ' · ' + f.mb + ' MB</span>' +
+      '<span class="av-state" id="av-state' + i + '">queued</span></div>');
+    avRows.push({ mb: f.mb, state: 'queued' });
   }
-  scrLog(`[cut] ${scrClips.length} clips written — no GPU used yet`, 'log-green');
-  scrStage('cut', 'done');
+  const raw = avRows.reduce((s, r) => s + r.mb, 0);
+  document.getElementById('av-total').textContent =
+    'not AV1: ' + avRows.length + ' files · ' + raw.toLocaleString() + ' MB — est. reclaim ' +
+    Math.round(raw * (1 - AV_RATIO)).toLocaleString() + ' MB';
+  document.getElementById('av-log').textContent =
+    'scan complete: ' + avRows.length + ' files listed (names + sizes only) — switch a worker ON to process';
+}
 
-  // 2 — human review
-  await delay(500);
-  scrStage('review', 'active');
-  scrLog('[review] holding every clip for a human decision', 'log-yellow');
-  for (let i = 0; i < scrClips.length; i++) {
-    await delay(300);
-    states[i] = { visible: true, cls: 'pending', label: 'awaiting review', showNote: true };
-    scrRenderClips(states);
-  }
-  for (let i = 0; i < scrClips.length; i++) {
-    await delay(620);
-    const c = scrClips[i];
-    if (c.verdict === 'approved') {
-      states[i] = { visible: true, cls: 'approved', label: 'approved', showNote: true };
-      scrLog(`[review] ${c.name}: approved — "${c.note}"`, 'log-green');
-    } else {
-      states[i] = { visible: true, cls: 'rejected', label: 'rejected — stops here', showNote: true };
-      saved++; scrSet('scr-saved', saved);
-      scrLog(`[review] ${c.name}: rejected — never reaches the GPU`, 'log-yellow');
+async function avSwitch(m) {
+  avOn[m] = !avOn[m];
+  const btn = document.getElementById('sw-' + m);
+  btn.classList.toggle('av-switch-on', avOn[m]);
+  btn.textContent = AV_LABEL[m] + ' · ' + (avOn[m] ? 'switch ON' : 'switch OFF');
+  if (avOn[m]) avRun();
+}
+
+async function avTick() {
+  for (let i = 0; i < avRows.length; i++) {
+    const r = avRows[i];
+    if (r.state === 'enc') {
+      r.state = 'done';
+      document.getElementById('av-row' + i).classList.add('done');
+      const st = document.getElementById('av-state' + i);
+      st.textContent = 'reclaimed −' + Math.round(r.mb * (1 - AV_RATIO)) + ' MB';
+      st.classList.add('state-done');
     }
-    scrRenderClips(states);
   }
-  scrStage('review', 'done');
-
-  // 3 — edits from the notes
-  await delay(450);
-  scrStage('edit', 'active');
-  scrLog('[edit] parsing reviewer notes and applying with ffmpeg', 'log-blue');
-  for (let i = 0; i < scrClips.length; i++) {
-    const c = scrClips[i];
-    if (c.verdict !== 'approved' || !c.edit) continue;
-    await delay(560);
-    states[i].label = c.edit;
-    scrRenderClips(states);
-    edits++; scrSet('scr-edits', edits);
-    scrLog(`[edit] ${c.name}: ${c.edit}`, 'log-green');
+  for (const m in avOn) {
+    if (!avOn[m]) continue;
+    for (let i = 0; i < avRows.length; i++) {
+      const r = avRows[i];
+      if (r.state === 'queued') {
+        r.state = 'enc';
+        document.getElementById('av-row' + i).classList.add('enc');
+        document.getElementById('av-state' + i).textContent = 'claimed by ' + AV_LABEL[m] + ' → encoding';
+        break;
+      }
+    }
   }
-  scrStage('edit', 'done');
-
-  // 4 — captioning, approved only
-  await delay(450);
-  scrStage('caption', 'active');
-  scrLog('[caption] loading vision model + whisper on the GPU', 'log-blue');
-  for (let i = 0; i < scrClips.length; i++) {
-    const c = scrClips[i];
-    if (c.verdict !== 'approved') continue;
-    states[i].cls = 'captioning'; states[i].label = 'captioning…';
-    scrRenderClips(states);
-    await delay(760);
-    gpu++; scrSet('scr-gpu', gpu);
-    states[i].cls = 'approved'; states[i].label = 'captioned';
-    scrRenderClips(states);
-    scrLog(`[caption] ${c.name}: scene + transcript written`, 'log-green');
-  }
-  scrStage('caption', 'done');
-
-  // 5 — routing
-  await delay(450);
-  scrStage('export', 'active');
-  scrLog('[export] routing by purpose: video+speech feeds BOTH sets', 'log-blue');
-  await delay(700);
-  scrLog('[export] h3 x2 · voice x3 — rejected clip exported nowhere', 'log-green');
-  scrStage('export', 'done');
-  scrLog(`[done] ${gpu} of ${scrClips.length} clips reached the GPU. The gate saved ${saved}.`, 'log-yellow');
-  scrRunning = false;
 }
 
-function resetScreening() {
-  scrRunning = false;
-  document.getElementById('scr-start').disabled = false;
-  document.getElementById('scr-reset').disabled = true;
-  document.getElementById('scr-log').innerHTML =
-    '<div style="color:#8B8E99;font-style:italic;">Press Start to run the simulation...</div>';
-  ['cut','review','edit','caption','export'].forEach(id => scrStage(id, ''));
-  scrSet('scr-gpu', 0); scrSet('scr-saved', 0); scrSet('scr-edits', 0);
-  scrRenderClips(scrClips.map(() => ({})));
+async function avRun() {
+  if (avActive) return;
+  avActive = true;
+  while (avOn.pc1 || avOn.pc2) {
+    if (!avRows.some((r) => r.state === 'queued' || r.state === 'enc')) break;
+    await avTick();
+    await delay(AV_TICK_MS);
+  }
+  if (avRows.length && avRows.every((r) => r.state === 'done')) {
+    document.getElementById('av-log').textContent =
+      '[done] ' + AV_FILES.length + ' files · ' +
+      Math.round(AV_FILES.reduce((s, f) => s + f.mb, 0) * (1 - AV_RATIO)).toLocaleString() +
+      ' MB reclaimed at the measured 34% ratio — Reset to re-scan';
+  }
+  avActive = false;
 }
-resetScreening();
+
+async function startAv1() {
+  if (window.__avAuto) return;
+  window.__avAuto = true;
+  if (!avRows.length) await avScan();
+  await delay(500);
+  await avSwitch('pc1');
+  await delay(AV_TICK_MS * 4);
+  if (avRows.every((r) => r.state === 'done')) return;
+  await avSwitch('pc1');
+  document.getElementById('av-log').textContent =
+    'paused — a few files done; switch PC 1 or PC 2 back ON to continue, Reset re-scans the folder';
+}
+
+function avReset() {
+  for (const m of ['pc1', 'pc2']) {
+    const btn = document.getElementById('sw-' + m);
+    btn.classList.remove('av-switch-on');
+    btn.textContent = AV_LABEL[m] + ' · switch OFF';
+    avOn[m] = false;
+  }
+  document.getElementById('av-log').textContent = 'panel reset —';
+  avRows = [];
+  avScan();
+}
+
+// Queue is listed at page load: a recruiter sees the files without pressing anything.
+avScan();
+// A scripted demo a couple of seconds later, then it pauses so the reader can drive the switches.
+setTimeout(startAv1, 2000);
+
+// ── Hover magnifier (loupe) over the architecture diagram ────────────────────
+// A lens circle shows #dgm at 2.2x directly under the pointer, so the small
+// labels are readable without zooming the whole page. Touch/coarse pointers
+// have no hover, so the lens is simply never shown — nothing to tap by mistake.
+(function () {
+  var wrap = document.querySelector('.arch-diagram');
+  if (!wrap) return;
+  var svg = wrap.querySelector('svg');
+  var lens = svg.querySelector('#lens');
+  if (!lens) return;
+  if (!window.matchMedia || !window.matchMedia('(pointer:fine)').matches) return;
+  var clip = svg.querySelector('#lensc'), bg = svg.querySelector('#lensBg');
+  var rim = svg.querySelector('#lensRim'), use = svg.querySelector('#lensUse');
+  var K = 2.2, R = 88;
+  function setLens(x, y) {
+    lens.setAttribute('opacity', '1');
+    clip.setAttribute('cx', x); clip.setAttribute('cy', y); clip.setAttribute('r', R);
+    bg.setAttribute('cx', x); bg.setAttribute('cy', y); bg.setAttribute('r', R);
+    rim.setAttribute('cx', x); rim.setAttribute('cy', y); rim.setAttribute('r', R);
+    use.setAttribute('transform', 'translate(' + (x * (1 - K)) + ',' + (y * (1 - K)) + ') scale(' + K + ')');
+  }
+  svg.addEventListener('mousemove', function (e) {
+    var pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY;
+    var m = svg.getScreenCTM(); if (!m) return;
+    var u = pt.matrixTransform(m.inverse());
+    setLens(u.x, u.y);
+  });
+  svg.addEventListener('mouseleave', function () { lens.setAttribute('opacity', '0'); });
+})();
 
 // ── Autoplay each simulation once when it scrolls into view ──────────────────
 // The demos are the point of the page and a recruiter will not press Start.
@@ -1037,11 +1099,11 @@ resetScreening();
       once.add(e.target);
       var id = e.target.id;
       if (id === 'demo-pipeline' && typeof startPipeline === 'function') startPipeline();
-      if (id === 'demo-screen' && typeof startScreening === 'function') startScreening();
+      if (id === 'demo-av1' && typeof startAv1 === 'function') startAv1();
     });
   }, { threshold: 0.4 });
   document.addEventListener('DOMContentLoaded', function () {
-    ['demo-pipeline', 'demo-screen'].forEach(function (id) {
+    ['demo-pipeline'].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) io.observe(el);
     });
